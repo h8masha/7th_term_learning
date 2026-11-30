@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(StudyPlannerQuick LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(Qt6 REQUIRED COMPONENTS Quick QuickControls2)
+qt_add_executable(planner WIN32 main.cpp)
+qt_add_resources(planner "ui" PREFIX "/" FILES Main.qml)
+target_link_libraries(planner PRIVATE Qt6::Quick Qt6::QuickControls2)
