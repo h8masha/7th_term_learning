@@ -1,0 +1,8 @@
+A = {1, /, :, =, T, S, M};
+X = {n, m, l, z};
+A1 = {T11/111};
+R = {Tn/m -> Sn:n/m=,
+     S1n:l/m=z -> Sn:l/m=zl,
+     S:l/m=z -> Mm=z,
+     M1m=z -> Mm=z111,
+     M=z -> z}
