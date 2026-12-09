@@ -6,10 +6,10 @@
 
 | Дисциплина | Что лежит в папке |
 | --- | --- |
-| [Администрирование вычислительных сетей](Administrating_computing_networks/) | Отчеты ЛР 1-3, включая работу с DNS. |
-| [Анализ данных и методы машинного обучения](Analysing_data_on_ml_methods/) | Отчеты ЛР 1-2, ноутбуки Forest Fires и Banknote Authentication, CSV и разбор для защиты. |
+| [Администрирование вычислительных сетей](Administrating_computing_networks/) | Отчеты ЛР 1-4, включая работу с DNS. |
+| [Анализ данных и методы машинного обучения](Analysing_data_on_ml_methods/) | Отчеты ЛР 1-2, ноутбуки Forest Fires и Banknote Authentication, CSV, разбор для защиты и конспект по ЛР 2. |
 | [Компьютерное моделирование](Computer_Moduling/) | ЛР 1-3. Оптимизация, пуассоновские потоки и прогнозирование временного ряда методом МНК. |
-| [Эволюционные методы программирования](Evolution_method_of_programming/) | Отчеты ЛР 1-2 и пример оптимизации генетическим алгоритмом на Python. |
+| [Эволюционные методы программирования](Evolution_method_of_programming/) | Отчеты ЛР 1-5, разбор работ, исходники на Python и графики результатов. |
 | [Программирование встраиваемых приложений](programming_embedded_application/) | Техническое задание, схема и курсовой проект калькулятора на STM32. |
 | [Теория вычислительных процессов](Theory_of_computing_processes/) | Отчеты ЛР 1-3 и Java-код для сравнения итерации и рекурсии, машины Тьюринга и системы Поста. |
 | [UX/UI](UX_UI/) | Отчеты ЛР 1-9, проект Blender для ЛР 6 и проекты Qt для ЛР 7-9. |
@@ -63,6 +63,8 @@ java -cp "$sample/classes" ru.tvp.lr.Main "$sample/instruction_for_lab3.txt"
 
 - Ноутбуки `.ipynb` можно открывать в Jupyter или Google Colab. Для [Banknote_LR2_V9.ipynb](Analysing_data_on_ml_methods/Banknote_LR2_V9.ipynb) загрузи [CSV варианта 9](Analysing_data_on_ml_methods/V9_classification_lr3.csv), когда ноутбук попросит файл.
 - Для [скрипта по эволюционным методам](Evolution_method_of_programming/main_2evolute.py) нужны пакеты `numpy`, `matplotlib` и `pymoo`.
+- ЛР 3-5 по эволюционным методам запускаются отдельно. Требования и команды собраны в [инструкции к Python-работам](Evolution_method_of_programming/python_labs/README.md).
+- Сохраненные результаты: [график ЛР 3](Evolution_method_of_programming/python_labs/lab3_results.png), [поверхности ЛР 4](Evolution_method_of_programming/python_labs/lab4_surfaces.png) и [дерево выражения ЛР 4](Evolution_method_of_programming/python_labs/lab4_tree.png).
 
 ### UX/UI и курсовой проект
 
