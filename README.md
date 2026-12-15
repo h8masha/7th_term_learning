@@ -9,7 +9,7 @@
 | [Администрирование вычислительных сетей](Administrating_computing_networks/) | Отчеты ЛР 1-4, включая работу с DNS. |
 | [Анализ данных и методы машинного обучения](Analysing_data_on_ml_methods/) | Отчеты ЛР 1-3, ноутбуки по лесным пожарам, распознаванию банкнот и классификации цветов. |
 | [Компьютерное моделирование](Computer_Moduling/) | ЛР 1-4. Оптимизация, пуассоновские потоки, прогноз методом МНК и численное решение ОДУ в Simulink. |
-| [Эволюционные методы программирования](Evolution_method_of_programming/) | Отчеты ЛР 1-5, разбор работ, исходники на Python и графики результатов. |
+| [Эволюционные методы программирования](Evolution_method_of_programming/) | Отчеты ЛР 1-8, разбор работ, исходники на Python и графики результатов. |
 | [Программирование встраиваемых приложений](programming_embedded_application/) | Курсовой проект калькулятора на STM32, схема подключения, фотографии стенда и пояснительная записка. |
 | [Теория вычислительных процессов](Theory_of_computing_processes/) | Отчеты ЛР 1-5, Java-код для ЛР 1-3 и схема конечного автомата для ЛР 4. |
 | [UX/UI](UX_UI/) | Отчеты ЛР 1-9, проект Blender для ЛР 6 и проекты Qt для ЛР 7-9. |
@@ -72,7 +72,8 @@ java -cp "$sample/classes" ru.tvp.lr.Main "$sample/instruction_for_lab3.txt"
 - Ноутбуки `.ipynb` можно открывать в Jupyter или Google Colab. Для [Banknote_LR2_V9.ipynb](Analysing_data_on_ml_methods/Banknote_LR2_V9.ipynb) загрузи [CSV варианта 9](Analysing_data_on_ml_methods/V9_classification_lr3.csv), когда ноутбук попросит файл.
 - Для ЛР 3 по анализу данных открой [ноутбук по классификации цветов](Analysing_data_on_ml_methods/Flower_CNN_LR3.ipynb) в Colab или Jupyter с TensorFlow. Если локальных копий нет, ноутбук скачает фотографии и веса MobileNetV2. Результаты описаны в [отчете](Analysing_data_on_ml_methods/4332_СмирновКА_ЛР3.docx).
 - Для [скрипта по эволюционным методам](Evolution_method_of_programming/main_2evolute.py) нужны пакеты `numpy`, `matplotlib` и `pymoo`.
-- ЛР 3-5 по эволюционным методам запускаются отдельно. Требования и команды собраны в [инструкции к Python-работам](Evolution_method_of_programming/python_labs/README.md).
+- ЛР 3-8 по эволюционным методам запускаются отдельно. Для ЛР 5-8 доступен запуск без окон с параметром --no-gui. [Команды и зависимости](Evolution_method_of_programming/python_labs/README.md).
+- В ЛР 6-8 разобраны муравьиный алгоритм, рой частиц и подбор коэффициентов COCOMO. [Разбор ЛР 5-8 (PDF)](Evolution_method_of_programming/Разбор_ЛР_5–8.pdf).
 - Сохраненные результаты: [график ЛР 3](Evolution_method_of_programming/python_labs/lab3_results.png), [поверхности ЛР 4](Evolution_method_of_programming/python_labs/lab4_surfaces.png) и [дерево выражения ЛР 4](Evolution_method_of_programming/python_labs/lab4_tree.png).
 
 ### UX/UI и курсовой проект

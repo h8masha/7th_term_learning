@@ -1,4 +1,5 @@
 """Оптимизация многомерных функций с помощью эволюционной стратегии."""
+import argparse
 from pathlib import Path
 from statistics import mean
 from time import perf_counter
@@ -46,6 +47,7 @@ def evolve(dimension, size, probability, seed):
 
 def population_chart(history):
     fig, axis = plt.subplots(figsize=(8, 6))
+    fig.canvas.manager.set_window_title("ЛР 5 | Пошаговый просмотр ЭС")
     fig.subplots_adjust(bottom=.18)
     line = np.linspace(-1, 1, 150)
     x, y = np.meshgrid(line, line)
@@ -75,6 +77,9 @@ def population_chart(history):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--no-gui', action='store_true')
+    args = parser.parse_args()
     settings = [(2, 40, .8), (2, 20, .8), (2, 80, .8),
                 (2, 40, .2), (2, 40, 1), (3, 40, .8)]
     stats = []
@@ -89,6 +94,7 @@ def main():
         print(f'n={dimension}, mu={size:2}, p={probability:.1f} '
               f'{elapsed:.4f} с, {generations:.1f} поколений, ошибка {error:.3e}')
     fig, axes = plt.subplots(1, 3, figsize=(11, 4), layout='constrained')
+    fig.canvas.manager.set_window_title("ЛР 5 | Эксперименты ЭС")
     labels = [f'{n}/{mu}/{p:g}' for n, mu, p in settings]
     for axis, values, title in zip(axes, zip(*stats),
                                   ['Время, с', 'Поколения', 'Ошибка по f']):
@@ -103,7 +109,8 @@ def main():
     print(f'Лучшее решение n=3: {history3[-1][0]}, f = {values3[-1]:.6g}')
     population_fig, slider = population_chart(history)
     population_fig.savefig(Path.cwd() / 'lab5_population.png', dpi=150)
-    plt.show()
+    if not args.no_gui:
+        plt.show()
 
 
 if __name__ == '__main__':
