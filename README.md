@@ -8,7 +8,7 @@
 | --- | --- |
 | [Администрирование вычислительных сетей](Administrating_computing_networks/) | Отчеты ЛР 1-4, включая работу с DNS. |
 | [Анализ данных и методы машинного обучения](Analysing_data_on_ml_methods/) | Отчеты ЛР 1-3, ноутбуки по лесным пожарам, распознаванию банкнот и классификации цветов. |
-| [Компьютерное моделирование](Computer_Moduling/) | ЛР 1-4. Оптимизация, пуассоновские потоки, прогноз методом МНК и численное решение ОДУ в Simulink. |
+| [Компьютерное моделирование](Computer_Moduling/) | ЛР 1-5. Оптимизация, пуассоновские потоки, прогноз методом МНК и моделирование ОДУ в Simulink. |
 | [Эволюционные методы программирования](Evolution_method_of_programming/) | Отчеты ЛР 1-8, разбор работ, исходники на Python и графики результатов. |
 | [Программирование встраиваемых приложений](programming_embedded_application/) | Курсовой проект калькулятора на STM32, схема подключения, фотографии стенда и пояснительная записка. |
 | [Теория вычислительных процессов](Theory_of_computing_processes/) | Отчеты ЛР 1-5, Java-код для ЛР 1-3 и схема конечного автомата для ЛР 4. |
@@ -26,6 +26,7 @@
 
 **ЛР 4.** Численное решение ОДУ в MATLAB и Simulink R2015b. [Проект и инструкция](Computer_Moduling/LR4/README.md), [отчет](Computer_Moduling/4331_СмирновКА_ЛР4_КМ.docx) и [результаты](Computer_Moduling/LR4/results/).
 
+**ЛР 5.** Моделирование динамических систем и управления, вариант 25. [Проект и инструкция](Computer_Moduling/LR5/README.md), [итоговый отчет](Computer_Moduling/4331_СмирновКА_ЛР5_КМ_итог.docx) и [графики и таблицы](Computer_Moduling/LR5/results/). Для запуска открой проект LR5 в MATLAB и Simulink и выбери нужную схему по инструкции.
 ## Теория вычислительных процессов
 
 - **ЛР 4.** Конечный автомат. [Отчет](Theory_of_computing_processes/4331_СмирновКА_ЛР4.docx), [схема PNG](Theory_of_computing_processes/Graph_automat.png) и [редактируемая схема Draw.io](Theory_of_computing_processes/Graph_automat.drawio).
@@ -80,4 +81,4 @@ java -cp "$sample/classes" ru.tvp.lr.Main "$sample/instruction_for_lab3.txt"
 
 - В UX/UI открой файл `.blend` из ЛР 6 в Blender. Для ЛР 7-9 открой `CMakeLists.txt` нужной работы в Qt Creator с Qt 6. Для ЛР 7-8 нужен Qt Widgets, для ЛР 9 - Qt Quick и Quick Controls 2.
 - Курсовой проект [калькулятора STM32F103C8T6](programming_embedded_application/Calculator_Keil/) открывается в Keil µVision. Настройка пакетов, сборка и проверка на плате описаны в [инструкции проекта](programming_embedded_application/Calculator_Keil/README.md).
-- К курсовому проекту приложены [схема подключения](programming_embedded_application/Схема_подключения.png), [фото стенда](programming_embedded_application/full_stand.jpg) и [финальная пояснительная записка](programming_embedded_application/Пояснительная_записка_Калькулятор_финал.docx).
+- К курсовому проекту приложены [схема подключения](programming_embedded_application/Схема_подключения.png), [фото стенда](programming_embedded_application/full_stand.jpg), [финальная пояснительная записка](programming_embedded_application/Пояснительная_записка_Калькулятор_финал.docx) и [PDF записки](programming_embedded_application/4331_СмирновКА_Пояснительная_записка_Калькулятор.pdf).
